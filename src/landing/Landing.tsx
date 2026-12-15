@@ -134,7 +134,7 @@ function Start({ projects, wizards, onOpen }: { projects: number; wizards: numbe
     <section className="hero">
       <div className="wrap">
         <h1>
-          Wybierz gotowy przedmiot, <em>ustaw wymiary</em> i drukuj.
+          Nic nie pasuje? Jest Inna <em>opcja</em>!
         </h1>
         <p className="lede">
           <strong>Nic nie projektujesz od zera.</strong> Bierzesz gotowy projekt albo odpowiadasz na pytania kreatora, a potem przesuwasz suwaki i wybierasz opcje.
