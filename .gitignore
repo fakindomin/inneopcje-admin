@@ -1,7 +1,10 @@
-.neon
-.env.local
-node_modules/
-.next/
-
-.vercel
-.env*
+node_modules
+dist
+*.log
+dist-single
+dist-lite
+.tmpt/
+dist-stamp/
+dist-pudelko/
+scripts/check/mshim.ts
+scripts/check/*.mjs
